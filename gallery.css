@@ -1,0 +1,804 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+
+body{
+    background-color: wheat;
+}
+header{
+    height: 60px;
+    background-color:#0f1111;
+    color: white;
+    font-size: 1.52rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-text h1{
+    padding: 50px;
+    font-weight: 800; 
+}
+.section{
+    height: 600px;
+}
+ p{
+    text-align: center;
+    width: 60%;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.7;
+    margin: 10px;
+    background-color: rgba(245, 222, 179, 0.033);
+}
+.content{
+    position: relative;
+    
+}
+.content p:hover{
+    font-size: 1.5rem;
+    margin-left: 20px;
+    font-weight: 600px;
+}
+.about-image{
+    position: absolute;
+    top: 5%;
+    right:5%;
+    height: 350px;
+    width: 350px;
+    border-radius: 5%;
+
+}
+.shop-sec{
+    display: flex;
+    flex-wrap: wrap;
+    height: 550px;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+    position: relative;
+}
+.Food{
+    font-size: 1.5rem;
+    font-weight: 700;
+    position: absolute;
+    /* left: 40%; */
+    top: 10px;
+}
+.box{
+    /* border: 2px solid black; */
+    margin-top:5%;
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+}
+.box-images{
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    transition: transform 0.4s ease,filter 0.4s ease;
+}
+
+.box-images:hover{
+    transform: scale(1.08);
+    filter: brightness(0.7);
+
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.box-content h2{
+    margin-left: 28%;
+}
+
+.box-content p{
+color: #007185;
+}
+.shop-sec1{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top:0% ;
+    height: 550px;
+    justify-content: space-evenly;
+    background-color: #2cae94;
+    position: relative;
+}
+.Food1{
+    font-size: 1.5rem;
+    font-weight: 700;
+    position: absolute;
+    /* left: 40%; */
+    top: 10px;
+}
+.box1{
+    /* border: 2px solid black; */
+    margin-top:5%;
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+}
+.box-images1{
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    transition: transform 0.4s ease,filter 0.4s ease;
+}
+
+.box-images1:hover{
+    transform: scale(1.08);
+    filter: brightness(0.7);
+
+}
+.box-content1{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.box-content1 h2{
+    margin-left: 28%;
+}
+
+.box-content p1{
+color: #007185;
+}
+
+.shop-sec2{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top:0% ;
+    height: 550px;
+    justify-content: space-evenly;
+    background-color: #eb7d16;
+    position: relative;
+}
+.Food2{
+    font-size: 1.5rem;
+    font-weight: 700;
+    position: absolute;
+    /* left: 40%; */
+    top: 10px;
+}
+.box2{
+    /* border: 2px solid black; */
+    margin-top:5%;
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+}
+.box-images2{
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    transition: transform 0.4s ease,filter 0.4s ease;
+}
+
+.box-images2:hover{
+    transform: scale(1.08);
+    filter: brightness(0.7);
+
+}
+.box-content2{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.box-content2 h2{
+    margin-left: 28%;
+}
+
+.box-content p2{
+color: #007185;
+}
+.shop-sec3{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top:0% ;
+    height: 550px;
+    justify-content: space-evenly;
+    background-color: #5a05b4;
+    position: relative;
+}
+.Food3{
+    font-size: 1.5rem;
+    font-weight: 700;
+    position: absolute;
+    /* left: 40%; */
+    top: 10px;
+}
+.box3{
+    /* border: 2px solid black; */
+    margin-top:5%;
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+}
+.box-images3{
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    transition: transform 0.4s ease,filter 0.4s ease;
+}
+
+.box-images3:hover{
+    transform: scale(1.08);
+    filter: brightness(0.7);
+
+}
+.box-content3{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.box-content3 h2{
+    margin-left: 28%;
+}
+.box-content p3{
+color: #007185;
+}
+
+
+.cursor-bubble{
+    width: 20px;
+    height: 20px;
+    background: black;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    transform: translate(-50%,-50%);
+    z-index: 9999;
+}
+.about-image{
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-size 0.4s ease;
+}
+.about-image:hover {
+    background-size: 110%;
+}
+/* =========================================================
+   GALLERY PAGE RESPONSIVE
+   Desktop = Existing gallery.css
+   Tablet = 2 cards
+   Mobile = 1 card
+   ========================================================= */
+
+
+/* =========================
+   TABLET
+   768px - 1024px
+   ========================= */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    /* Gallery top section */
+
+    body > header:not(.food-nav) {
+        height: 60px;
+        font-size: 1.4rem;
+    }
+
+    .section {
+        height: auto;
+        min-height: 650px;
+        padding-bottom: 40px;
+    }
+
+    .about-text h1 {
+        padding: 35px 30px;
+        font-size: 42px;
+        max-width: 600px;
+        line-height: 1.2;
+    }
+
+    .content {
+        position: relative;
+        min-height: 420px;
+        padding: 20px;
+    }
+
+    .content p {
+        width: 50%;
+        font-size: 16px;
+        line-height: 1.6;
+        margin: 20px;
+    }
+
+    .about-image {
+        width: 320px;
+        height: 320px;
+        right: 5%;
+        top: 20px;
+        background-size: cover;
+        background-position: center;
+    }
+
+
+    /* =====================
+       RESTAURANT AMBIENCE
+       ===================== */
+
+    .shop-sec {
+        height: auto;
+        min-height: 650px;
+        padding: 65px 20px 35px;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: 20px;
+    }
+
+    .shop-sec > .Food {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 15px;
+        white-space: nowrap;
+        font-size: 1.4rem;
+    }
+
+    .shop-sec .box {
+        width: 45%;
+        height: 400px;
+        margin-top: 20px;
+        box-sizing: border-box;
+    }
+
+    .shop-sec .box-images {
+        height: 300px;
+        background-size: cover;
+        background-position: center;
+    }
+
+
+    /* =====================
+       SPECIAL MOMENTS
+       ===================== */
+
+    .shop-sec1 {
+        height: auto;
+        min-height: 650px;
+        padding: 65px 20px 35px;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: 20px;
+    }
+
+    .Food1 {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 15px;
+        white-space: nowrap;
+    }
+
+    .shop-sec1 .box1 {
+        width: 45%;
+        height: 400px;
+        margin-top: 20px;
+        box-sizing: border-box;
+    }
+
+    .shop-sec1 .box-images1 {
+        height: 300px;
+        background-size: cover;
+        background-position: center;
+    }
+
+
+    /* =====================
+       BEHIND THE SCENES
+       ===================== */
+
+    .shop-sec2 {
+        height: auto;
+        min-height: 650px;
+        padding: 65px 20px 35px;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: 20px;
+    }
+
+    .Food2 {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 15px;
+        white-space: nowrap;
+    }
+
+    .shop-sec2 .box2 {
+        width: 45%;
+        height: 400px;
+        margin-top: 20px;
+        box-sizing: border-box;
+    }
+
+    .shop-sec2 .box-images2 {
+        height: 300px;
+        background-size: cover;
+        background-position: center;
+    }
+
+
+    /* =====================
+       RESTAURANT EXPERIENCE
+       ===================== */
+
+    .shop-sec3 {
+        height: auto;
+        min-height: 650px;
+        padding: 65px 20px 35px;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: 20px;
+    }
+
+    .Food3 {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 15px;
+        white-space: nowrap;
+    }
+
+    .shop-sec3 .box3 {
+        width: 45%;
+        height: 400px;
+        margin-top: 20px;
+        box-sizing: border-box;
+    }
+
+    .shop-sec3 .box-images3 {
+        height: 300px;
+        background-size: cover;
+        background-position: center;
+    }
+}
+
+
+/* =========================
+   MOBILE
+   0px - 767px
+   ========================= */
+
+@media (max-width: 767px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+
+    /* =====================
+       GALLERY HEADER
+       ===================== */
+
+    body > header:not(.food-nav) {
+        width: 100%;
+        height: 55px;
+        font-size: 1.3rem;
+    }
+
+
+    /* =====================
+       TOP GALLERY SECTION
+       ===================== */
+
+    .section {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding-bottom: 30px;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+    .about-text h1 {
+        width: 100%;
+        padding: 30px 18px 15px;
+        margin: 0;
+
+        font-size: 30px;
+        line-height: 1.2;
+        text-align: center;
+    }
+
+    .content {
+        width: 100%;
+        min-height: 0;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        padding: 10px 15px 30px;
+    }
+
+    .content p {
+        width: 100%;
+        max-width: 500px;
+
+        margin: 10px 0 25px;
+        padding: 0;
+
+        font-size: 15px;
+        line-height: 1.6;
+        text-align: center;
+    }
+
+    .content p:hover {
+        font-size: 15px;
+        margin-left: 0;
+        font-weight: 400;
+    }
+
+
+    /* Gallery main image */
+
+    .about-image {
+        position: relative;
+
+        top: auto;
+        right: auto;
+
+        width: 100%;
+        max-width: 340px;
+        height: 280px;
+
+        margin: 0 auto;
+
+        border-radius: 10px;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+
+    /* =====================
+       COMMON SECTION SETUP
+       ===================== */
+
+    .shop-sec,
+    .shop-sec1,
+    .shop-sec2,
+    .shop-sec3 {
+
+        width: 100%;
+        height: auto;
+        min-height: 0;
+
+        padding: 65px 15px 30px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        gap: 20px;
+    }
+
+
+    /* =====================
+       SECTION HEADINGS
+       ===================== */
+
+    .Food,
+    .Food1,
+    .Food2,
+    .Food3 {
+
+        position: absolute;
+
+        left: 50%;
+        transform: translateX(-50%);
+
+        top: 18px;
+
+        width: 100%;
+
+        margin: 0;
+
+        text-align: center;
+
+        font-size: 1.3rem;
+
+        white-space: nowrap;
+    }
+
+
+    /* =====================
+       AMBIENCE CARDS
+       ===================== */
+
+    .shop-sec .box,
+    .shop-sec1 .box1,
+    .shop-sec2 .box2,
+    .shop-sec3 .box3 {
+
+        width: 100%;
+        max-width: 350px;
+
+        height: auto;
+        min-height: 390px;
+
+        margin-top: 10px;
+
+        padding: 15px 0;
+
+        background-color: white;
+    }
+
+
+    /* =====================
+       CARD CONTENT
+       ===================== */
+
+    .box-content,
+    .box-content1,
+    .box-content2,
+    .box-content3 {
+
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+
+    /* =====================
+       CARD HEADINGS
+       ===================== */
+
+    .box-content h2,
+    .box-content1 h2,
+    .box-content2 h2,
+    .box-content3 h2 {
+
+        margin: 5px 0 15px;
+
+        font-size: 20px;
+
+        line-height: 1.3;
+
+        text-align: center;
+    }
+
+
+    /* =====================
+       CARD IMAGES
+       ===================== */
+
+    .box-images,
+    .box-images1,
+    .box-images2,
+    .box-images3 {
+
+        width: 100%;
+
+        height: 300px;
+
+        margin-top: 10px;
+        margin-bottom: 10px;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+
+    /* =====================
+       MOBILE IMAGE HOVER
+       ===================== */
+
+    .box-images:hover,
+    .box-images1:hover,
+    .box-images2:hover,
+    .box-images3:hover {
+
+        transform: none;
+        filter: none;
+    }
+
+
+    /* =====================
+       CURSOR BUBBLE
+       ===================== */
+
+    .cursor-bubble {
+        display: none;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE
+   0px - 480px
+   ========================= */
+
+@media (max-width: 480px) {
+
+    .about-text h1 {
+        font-size: 27px;
+        padding: 25px 15px 10px;
+    }
+
+    .content {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .content p {
+        font-size: 14px;
+        line-height: 1.55;
+    }
+
+    .about-image {
+        width: 100%;
+        height: 250px;
+    }
+
+
+    .shop-sec,
+    .shop-sec1,
+    .shop-sec2,
+    .shop-sec3 {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+
+    .Food,
+    .Food1,
+    .Food2,
+    .Food3 {
+        font-size: 1.2rem;
+    }
+
+
+    .shop-sec .box,
+    .shop-sec1 .box1,
+    .shop-sec2 .box2,
+    .shop-sec3 .box3 {
+
+        width: 100%;
+        max-width: 100%;
+
+        min-height: 360px;
+    }
+
+
+    .box-images,
+    .box-images1,
+    .box-images2,
+    .box-images3 {
+        height: 270px;
+    }
+
+
+    .box-content h2,
+    .box-content1 h2,
+    .box-content2 h2,
+    .box-content3 h2 {
+        font-size: 18px;
+    }
+}

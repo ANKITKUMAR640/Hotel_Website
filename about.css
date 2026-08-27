@@ -1,0 +1,705 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color:wheat ;
+}
+.about-heading{
+    height: 100px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.about-heading p{
+    position: absolute;
+    bottom: 10px;
+    color: white;
+    font-size: 1.2rem;
+    margin-top:10px ;
+}
+.about-content{
+    position: relative;
+}
+.about-image{
+    height: 450px;
+    width: 450px;
+    border-radius: 5%;
+    position: absolute;
+    right: 40px;
+    top: 30px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    transition: transform 0.4s ease,filter 0.4s ease;
+}
+
+.about-image:hover{
+    transform: scale(1.08);
+    filter: brightness(0.7);
+
+}
+.about-text h5{
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 20px;
+    margin: 50px;
+}
+.about-text h1{
+    font-size: 52px;
+    line-height: 1.1;
+     padding: 20px;
+    margin: 40px;
+    margin-bottom: 25px;
+    
+}
+.para{
+    padding: 80px;
+    font-size: 17px;
+    line-height: 1.5;
+    max-width: 850px;;
+}
+
+.para0{
+    padding: 50px;
+    max-width: 800px;
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+.shop-sec{
+    display: flex;
+    flex-wrap: wrap;
+    height: 480px;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+    position: relative;
+}
+.Food{
+    font-size: 1.5rem;
+    font-weight: 700;
+    position: absolute;
+    left: 50%;
+    top: 10px;
+}
+.box{
+    /* border: 2px solid black; */
+    margin-top: 45px;
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+}
+.box-images{
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    transition: transform 0.4s ease,filter 0.4s ease;
+}
+
+.box-images:hover{
+    transform: scale(1.08);
+    filter: brightness(0.7);
+
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.box-content p{
+color: #007185;
+}
+footer{
+    /* position: relative; */
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn-primary{
+ /* position: absolute;
+ top: 10px;
+ left: 50%;   */
+background-color: #e67e22;
+height: 70px;
+width: 200px;
+font-size: 18px;
+font-weight: 700;
+color: white;
+border: none;
+border-radius: 10px;
+text-align: center;
+cursor: pointer;
+align-items: center;
+justify-content: center;
+display: flex;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.cursor-bubble{
+    width: 20px;
+    height: 20px;
+    background: black;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    transform: translate(-50%,-50%);
+    z-index: 9999;
+}
+/* =========================================================
+   ABOUT PAGE RESPONSIVE
+   Desktop + Tablet + Mobile
+   ========================================================= */
+
+
+/* =========================
+   TABLET
+   768px - 1024px
+   ========================= */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* About heading */
+
+    .about-heading {
+        height: 100px;
+        text-align: center;
+    }
+
+    .about-heading h2 {
+        font-size: 28px;
+    }
+
+    .about-heading p {
+        font-size: 15px;
+        width: 100%;
+        margin: 0;
+    }
+
+
+    /* Main about section */
+
+    .section {
+        height: auto;
+        min-height: 900px;
+    }
+
+    .about-content {
+        position: relative;
+        min-height: 800px;
+    }
+
+
+    /* About image */
+
+    .about-image {
+        width: 320px;
+        height: 320px;
+
+        right: 30px;
+        top: 30px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+
+    /* About text */
+
+    .about-text {
+        width: 100%;
+    }
+
+    .about-text h5 {
+        font-size: 15px;
+        padding: 15px;
+        margin: 35px 20px 10px;
+    }
+
+    .about-text h1 {
+        font-size: 40px;
+        line-height: 1.15;
+
+        padding: 15px;
+        margin: 25px 20px;
+
+        max-width: 600px;
+    }
+
+    .para {
+        padding: 30px;
+        font-size: 16px;
+        line-height: 1.6;
+        max-width: 600px;
+    }
+
+    .para0 {
+        padding: 30px;
+        font-size: 18px;
+        line-height: 1.6;
+        max-width: 600px;
+    }
+
+
+    /* Our speciality */
+
+    .shop-sec {
+        height: auto;
+        min-height: 650px;
+
+        padding: 65px 20px 35px;
+
+        display: flex;
+        flex-wrap: wrap;
+
+        justify-content: space-evenly;
+
+        gap: 20px;
+    }
+
+    .shop-sec .Food {
+        left: 50%;
+        transform: translateX(-50%);
+
+        top: 15px;
+
+        width: 100%;
+
+        text-align: center;
+
+        white-space: nowrap;
+    }
+
+    .shop-sec .box {
+        width: 45%;
+        height: 400px;
+
+        margin-top: 20px;
+
+        box-sizing: border-box;
+    }
+
+    .shop-sec .box-images {
+        height: 300px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+
+    /* Footer button */
+
+    footer {
+        height: 120px;
+    }
+
+    .btn-primary {
+        width: 200px;
+        height: 60px;
+    }
+}
+
+
+/* =========================
+   MOBILE
+   0px - 767px
+   ========================= */
+
+@media (max-width: 767px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+
+    /* =====================
+       ABOUT HEADING
+       ===================== */
+
+    .about-heading {
+        width: 100%;
+        height: 90px;
+
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .about-heading h2 {
+        font-size: 25px;
+        margin: 0;
+    }
+
+    .about-heading p {
+        position: static;
+
+        width: 100%;
+
+        margin: 5px 0 0;
+        padding: 0;
+
+        font-size: 14px;
+        line-height: 1.4;
+
+        text-align: center;
+    }
+
+
+    /* =====================
+       MAIN ABOUT SECTION
+       ===================== */
+
+    .section {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+    }
+
+    .about-content {
+        width: 100%;
+
+        position: relative;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+
+        padding: 20px 15px 35px;
+    }
+
+
+    /* =====================
+       ABOUT IMAGE
+       ===================== */
+
+    .about-image {
+        position: relative;
+
+        top: auto;
+        right: auto;
+
+        width: 100%;
+        max-width: 340px;
+
+        height: 280px;
+
+        margin: 10px auto 25px;
+
+        border-radius: 12px;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .about-image:hover {
+        transform: none;
+        filter: none;
+    }
+
+
+    /* =====================
+       ABOUT TEXT
+       ===================== */
+
+    .about-text {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .about-text h5 {
+        width: 100%;
+
+        font-size: 13px;
+        letter-spacing: 1px;
+
+        padding: 10px;
+        margin: 0 0 10px;
+
+        text-align: center;
+    }
+
+    .about-text h1 {
+        width: 100%;
+
+        font-size: 30px;
+        line-height: 1.2;
+
+        padding: 10px 5px;
+        margin: 0 0 15px;
+
+        text-align: center;
+    }
+
+
+    /* =====================
+       PARAGRAPHS
+       ===================== */
+
+    .para,
+    .para0 {
+        width: 100%;
+
+        max-width: 600px;
+
+        padding: 0 5px;
+
+        margin: 10px 0;
+
+        font-size: 15px;
+
+        line-height: 1.65;
+
+        text-align: center;
+    }
+
+    .para0 {
+        font-size: 15px;
+    }
+
+
+    /* =====================
+       OUR SPECIALITY
+       ===================== */
+
+    .shop-sec {
+        width: 100%;
+
+        height: auto;
+        min-height: 0;
+
+        padding: 65px 15px 30px;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 20px;
+    }
+
+
+    /* Section heading */
+
+    .shop-sec .Food {
+        position: absolute;
+
+        left: 50%;
+        transform: translateX(-50%);
+
+        top: 18px;
+
+        width: 100%;
+
+        margin: 0;
+
+        font-size: 1.3rem;
+
+        text-align: center;
+
+        white-space: nowrap;
+    }
+
+
+    /* =====================
+       SPECIALITY CARDS
+       ===================== */
+
+    .shop-sec .box {
+        width: 100%;
+        max-width: 350px;
+
+        height: auto;
+        min-height: 380px;
+
+        margin-top: 10px;
+
+        padding: 15px 0;
+
+        background-color: white;
+    }
+
+
+    /* Card content */
+
+    .shop-sec .box-content {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+
+    /* Card heading */
+
+    .shop-sec .box-content h2 {
+        margin: 5px 0 15px;
+
+        font-size: 20px;
+        line-height: 1.3;
+
+        text-align: center;
+    }
+
+
+    /* Card images */
+
+    .shop-sec .box-images {
+        width: 100%;
+
+        height: 280px;
+
+        margin-top: 10px;
+        margin-bottom: 10px;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+
+    /* Disable hover scaling on touch screens */
+
+    .shop-sec .box-images:hover {
+        transform: none;
+        filter: none;
+    }
+
+
+    /* =====================
+       FOOTER
+       ===================== */
+
+    footer {
+        width: 100%;
+        height: 120px;
+
+        display: flex;
+
+        justify-content: center;
+        align-items: center;
+    }
+
+    .btn-primary {
+        width: 200px;
+        height: 60px;
+
+        font-size: 16px;
+
+        border-radius: 8px;
+    }
+
+
+    /* =====================
+       CURSOR
+       ===================== */
+
+    .cursor-bubble {
+        display: none;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE
+   0px - 480px
+   ========================= */
+
+@media (max-width: 480px) {
+
+    .about-heading {
+        height: 85px;
+    }
+
+    .about-heading h2 {
+        font-size: 23px;
+    }
+
+    .about-heading p {
+        font-size: 13px;
+    }
+
+
+    /* About image */
+
+    .about-image {
+        max-width: 100%;
+        height: 250px;
+    }
+
+
+    /* Text */
+
+    .about-text h5 {
+        font-size: 12px;
+    }
+
+    .about-text h1 {
+        font-size: 27px;
+    }
+
+    .para,
+    .para0 {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    /* Cards */
+
+    .shop-sec {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .shop-sec .box {
+        width: 100%;
+        max-width: 100%;
+
+        min-height: 350px;
+    }
+
+    .shop-sec .box-images {
+        height: 260px;
+    }
+
+    .shop-sec .box-content h2 {
+        font-size: 18px;
+    }
+
+
+    /* Footer */
+
+    .btn-primary {
+        width: 180px;
+        height: 55px;
+
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact-page</title>
+    <link rel="stylesheet" href="contact.css">
+     <!-- <link rel="stylesheet" href="responsive.css"> -->
+</head>
+<body>
+    <section class="contact-section" id="contact">
+
+    <div class="contact-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Contact <span>Us</span></h2>
+        <div class="heading-line"></div>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>Let's Talk About Food!</h3>
+
+            <p class="contact-description">
+                Have a question, want to make a reservation, or simply
+                want to know more about our delicious food? We would love
+                to hear from you.
+            </p>
+
+            <div class="info-box">
+                <div class="info-icon">📍</div>
+                <div>
+                    <h4>Our Location</h4>
+                    <p>Muzaffarpur, Bihar, India</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-icon">📞</div>
+                <div>
+                    <h4>Phone Number</h4>
+                    <p>+91 7033737767</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-icon">✉️</div>
+                <div>
+                    <h4>Email Address</h4>
+                    <p>mkankit2613@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-icon">🕒</div>
+                <div>
+                    <h4>Opening Hours</h4>
+                    <p>Mon - Sun: 10:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Right Side -->
+        <div class="contact-form-box">
+
+            <h3>Send Us a Message</h3>
+
+            <form>
+
+                <div class="input-row">
+
+                    <div class="input-group">
+                        <label for="name">Your Name</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            placeholder="Enter your name"
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Your Email</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            placeholder="Enter your email"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="input-group">
+                    <label for="phone">Phone Number</label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        placeholder="Enter your phone number"
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Your Message</label>
+                    <textarea 
+                        id="message" 
+                        rows="6"
+                        placeholder="Write your message..."
+                    ></textarea>
+                </div>
+
+                <button type="submit">
+                    Send Message
+                    <span>→</span>
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+<div class="cursor-bubble"></div>
+      <script>
+        const bubble=document.querySelector(".cursor-bubble");
+        document.addEventListener("mousemove",function(e){
+            bubble.style.left=e.clientX +"px";
+            bubble.style.top=e.clientY + "px";
+
+        });
+      </script>
+</body>
+</html>

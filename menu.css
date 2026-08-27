@@ -1,0 +1,523 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.head-menu{
+   height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+ul{
+    list-style: none;
+    display:flex;
+    gap: 140px;
+}
+
+
+
+.explore-menu{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+    position: relative;
+}
+.Food{
+    font-size: 1.5rem;
+    font-weight: 700;
+    position: absolute;
+    left: 50%;
+    top: 10px;
+}
+.box{
+    /* border: 2px solid black; */
+    margin-top: 45px;
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+}
+.box-images{
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+
+
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.box-content p{
+color: #007185;
+}
+.explore-chief{
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content: space-between;
+    margin: 25px;
+    background-color: #e2e7e6;
+    position: relative;
+}
+.Food{
+    font-size: 1.5rem;
+    font-weight: 700;
+    position: absolute;
+    left: 50%;
+    top: 10px;
+}
+.box-chief{
+    /* border: 2px solid black; */
+    margin-top: 45px;
+    height: 400px;
+    width: 32%;
+    background-color: white;
+    padding: 20px 0px 15px;
+}
+.box-images{
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+.box-images:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0, 0.25);
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.box-content p{
+color: #007185;
+}
+
+.cursor-bubble{
+    width: 15px;
+    height: 15px;
+    background: black;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    transform: translate(-50%,-50%);
+    z-index: 9999;
+}
+/* =========================================
+   MOBILE RESPONSIVE DESIGN - MENU PAGE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    /* ---------- PAGE BASE ---------- */
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+
+    /* ---------- MENU HEADER ---------- */
+
+    .head-menu {
+        width: 100%;
+        min-height: 115px;
+        height: auto;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        padding: 14px 12px;
+        gap: 12px;
+    }
+
+    .menu-title {
+        font-size: 1.5rem;
+        line-height: 1.2;
+        text-align: center;
+    }
+
+
+    /* ---------- MENU NAVIGATION ---------- */
+
+    .nav-menu {
+        width: 100%;
+    }
+
+    .nav-menu ul {
+        width: 100%;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+
+        gap: 8px 16px;
+    }
+
+    .nav-menu li {
+        white-space: nowrap;
+        font-size: 0.9rem;
+    }
+
+    .nav-menu a {
+        display: inline-block;
+        padding: 3px 2px;
+    }
+
+
+    /* =========================================
+       POPULAR DISHES + CHEF SPECIAL
+       ========================================= */
+
+    .explore-menu {
+        width: 100%;
+
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 16px;
+
+        padding: 65px 12px 20px;
+
+        margin: 0;
+
+        position: relative;
+    }
+
+
+    /* ---------- SECTION TITLE ---------- */
+
+    .explore-menu .Food {
+        position: absolute;
+
+        top: 18px;
+        left: 0;
+        right: 0;
+
+        width: 100%;
+
+        text-align: center;
+
+        font-size: 1.3rem;
+        line-height: 1.3;
+    }
+
+
+    /* ---------- FOOD CARDS ---------- */
+
+    .explore-menu .box {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+
+        margin: 0;
+        padding: 10px 8px 14px;
+
+        background-color: white;
+
+        border-radius: 8px;
+
+        overflow: hidden;
+    }
+
+
+    /* ---------- CARD CONTENT ---------- */
+
+    .explore-menu .box-content {
+        width: 100%;
+
+        margin: 0;
+
+        display: flex;
+        flex-direction: column;
+    }
+
+
+    /* ---------- FOOD IMAGE ---------- */
+
+    .explore-menu .box-images {
+        width: 100%;
+        height: 155px;
+
+        margin: 0 0 10px 0;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        border-radius: 6px;
+    }
+
+
+    /* ---------- FOOD NAME ---------- */
+
+    .explore-menu .box-content h2 {
+        font-size: 1rem;
+        line-height: 1.25;
+
+        margin: 0 0 7px 0;
+    }
+
+
+    /* ---------- FOOD DESCRIPTION ---------- */
+
+    .explore-menu .box-content details {
+        font-size: 0.78rem;
+        line-height: 1.4;
+
+        margin-bottom: 8px;
+    }
+
+
+    /* ---------- PRICE ---------- */
+
+    .explore-menu .box-content {
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+
+
+    /* ---------- ADD TO CART ---------- */
+
+    .explore-menu .box-content a {
+        display: inline-block;
+
+        width: fit-content;
+
+        margin-top: 7px;
+        padding: 6px 10px;
+
+        background-color: #007185;
+        color: white;
+
+        border-radius: 5px;
+
+        font-size: 0.75rem;
+        text-decoration: none;
+    }
+
+
+    /* =========================================
+       CHEF SECTION
+       ========================================= */
+
+    .explore-chief {
+        width: calc(100% - 24px);
+
+        margin: 16px 12px;
+
+        padding: 65px 0 20px;
+
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 16px;
+
+        position: relative;
+
+        box-sizing: border-box;
+    }
+
+
+    /* ---------- CHEF SECTION TITLE ---------- */
+
+    .explore-chief .Food {
+        position: absolute;
+
+        top: 18px;
+        left: 0;
+        right: 0;
+
+        width: 100%;
+
+        text-align: center;
+
+        font-size: 1.3rem;
+        line-height: 1.3;
+    }
+
+
+    /* ---------- CHEF CARDS ---------- */
+
+    .explore-chief .box-chief {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+
+        margin: 0;
+        padding: 10px 8px 14px;
+
+        background-color: white;
+
+        border-radius: 8px;
+
+        overflow: hidden;
+    }
+
+
+    /* ---------- CHEF CONTENT ---------- */
+
+    .explore-chief .box-content {
+        width: 100%;
+        margin: 0;
+    }
+
+
+    /* ---------- CHEF IMAGE ---------- */
+
+    .explore-chief .box-images {
+        width: 100%;
+        height: 155px;
+
+        margin: 10px 0;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        border-radius: 6px;
+    }
+
+
+    /* ---------- CHEF NAME ---------- */
+
+    .explore-chief .box-content h2 {
+        font-size: 1rem;
+        line-height: 1.25;
+
+        margin: 0 0 8px 0;
+    }
+
+
+    /* ---------- CHEF DESCRIPTION ---------- */
+
+    .explore-chief .box-content details {
+        font-size: 0.78rem;
+        line-height: 1.4;
+    }
+
+
+    /* ---------- REMOVE HORIZONTAL OVERFLOW ---------- */
+
+    .content {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+   ========================================= */
+
+@media (max-width: 480px) {
+
+    .head-menu {
+        min-height: 120px;
+        padding: 12px 8px;
+    }
+
+    .menu-title {
+        font-size: 1.4rem;
+    }
+
+    .nav-menu ul {
+        gap: 7px 13px;
+    }
+
+    .nav-menu li {
+        font-size: 0.82rem;
+    }
+
+
+    /* Food cards */
+
+    .explore-menu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+
+        padding: 60px 8px 16px;
+    }
+
+    .explore-menu .Food {
+        top: 16px;
+        font-size: 1.2rem;
+    }
+
+    .explore-menu .box {
+        padding: 8px 7px 12px;
+    }
+
+    .explore-menu .box-images {
+        height: 135px;
+    }
+
+    .explore-menu .box-content h2 {
+        font-size: 0.92rem;
+    }
+
+    .explore-menu .box-content details {
+        font-size: 0.74rem;
+    }
+
+    .explore-menu .box-content a {
+        font-size: 0.7rem;
+        padding: 5px 8px;
+    }
+
+
+    /* Chef cards */
+
+    .explore-chief {
+        width: calc(100% - 16px);
+
+        margin: 12px 8px;
+
+        padding: 60px 0 16px;
+
+        gap: 12px;
+    }
+
+    .explore-chief .Food {
+        top: 16px;
+        font-size: 1.2rem;
+    }
+
+    .explore-chief .box-chief {
+        padding: 8px 7px 12px;
+    }
+
+    .explore-chief .box-images {
+        height: 135px;
+    }
+
+    .explore-chief .box-content h2 {
+        font-size: 0.92rem;
+    }
+
+    .explore-chief .box-content details {
+        font-size: 0.74rem;
+    }
+}
