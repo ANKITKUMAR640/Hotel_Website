@@ -182,3 +182,264 @@ color: white;
 .box-images:hover {
     background-size: 110%;
 }
+/* ================================
+   HOME SECTION RESPONSIVE DESIGN
+   ================================ */
+
+@media (max-width: 768px) {
+
+    /* Main Home Area */
+    .aman {
+        height: auto;
+        min-height: auto;
+    }
+
+    .home {
+        min-width: 0;
+        width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    /* Home Text */
+    .content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .content h5 {
+        font-size: 14px;
+        letter-spacing: 1.5px;
+    }
+
+    .content h1 {
+        font-size: 34px;
+        line-height: 1.2;
+        margin: 15px 0;
+    }
+
+    .content p {
+        font-size: 16px;
+        line-height: 1.6;
+        max-width: 100%;
+        margin: auto;
+    }
+
+    /* Home Image */
+    .div {
+        position: relative;
+        right: auto;
+        top: auto;
+        bottom: auto;
+
+        width: 100%;
+        max-width: 400px;
+        height: 300px;
+
+        margin: 20px auto 0;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        border-radius: 10px;
+    }
+
+
+    /* ================================
+       WHY YOU CHOOSE US
+       ================================ */
+
+    .shop-sec {
+        width: 100%;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        padding: 60px 15px 30px;
+        gap: 20px;
+    }
+
+    .shop-sec .Food {
+        position: static;
+        width: 100%;
+        text-align: center;
+
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .shop-sec .box {
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+        min-height: 400px;
+
+        margin-top: 0;
+        padding: 15px 0;
+
+        box-sizing: border-box;
+    }
+
+    .shop-sec .box-images {
+        width: 100%;
+        height: 300px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .box-content {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    .box-content h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+
+    /* ================================
+       FOOD CATEGORIES
+       ================================ */
+
+    .explore-menu {
+        width: 100%;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        padding: 60px 15px 30px;
+        gap: 20px;
+    }
+
+    .explore-menu .Food {
+        position: static;
+        width: 100%;
+        text-align: center;
+
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .explore-menu .box {
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+        min-height: 400px;
+
+        margin-top: 0;
+        padding: 15px 0;
+
+        box-sizing: border-box;
+    }
+
+    .explore-menu .box-images {
+        width: 100%;
+        height: 300px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .explore-menu .box-content h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .explore-menu .box-content p {
+        text-align: center;
+        font-size: 16px;
+    }
+
+
+    /* ================================
+       BUTTON SECTION
+       ================================ */
+
+    .btn {
+        width: 100%;
+        height: auto;
+
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 15px;
+        padding: 25px 15px;
+        margin-top: 0;
+    }
+
+    .btn a {
+        width: 80%;
+        max-width: 300px;
+
+        box-sizing: border-box;
+
+        text-align: center;
+        padding: 12px 20px;
+    }
+}
+
+
+/* ================================
+   SMALL MOBILE PHONES
+   ================================ */
+
+@media (max-width: 480px) {
+
+    .home {
+        padding: 30px 15px;
+    }
+
+    .content h5 {
+        font-size: 13px;
+    }
+
+    .content h1 {
+        font-size: 28px;
+    }
+
+    .content p {
+        font-size: 15px;
+    }
+
+    .div {
+        height: 250px;
+    }
+
+    .shop-sec,
+    .explore-menu {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .shop-sec .box,
+    .explore-menu .box {
+        width: 95%;
+    }
+
+    .shop-sec .box-images,
+    .explore-menu .box-images {
+        height: 280px;
+    }
+
+    .box-content h2 {
+        font-size: 20px;
+    }
+
+    .btn a {
+        width: 90%;
+    }
+}
